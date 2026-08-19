@@ -129,7 +129,7 @@ That empty subclass is a complete editor. `[NodeGraphEditor]` links the window t
 
 Paste places nodes at the mouse position and keeps any connections that existed between the copied nodes.
 
-![Node Creation Menu](Documentation~images/node-creation-menu.png)
+![Node Creation Menu](Documentation~/images/node-creation-menu.png)
 
 ## Ports and Connections
 
@@ -153,7 +153,7 @@ A connection is only created between an output and an input whose `DataType` mat
 
 Click a connection so select it, then press Delete to remove it.
 
-![Ports and Connections](Documentation~images/ports-and-connections.png)
+![Ports and Connections](Documentation~/images/ports-and-connections.png)
 
 ### Port Colors
 
@@ -200,7 +200,7 @@ public class DialogueLinePanel : NodePanel
 
 Panels are resolved up the inheritence chain, so a panel registered for a base node type applies to everything derived from it.
 
-![Data Panel](Documentation~images/data-panel.png)
+![Data Panel](Documentation~/images/data-panel.png)
 
 ## Custom Node Visuals
 
