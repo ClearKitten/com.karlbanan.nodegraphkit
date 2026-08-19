@@ -1,0 +1,26 @@
+{
+  "name": "com.karlbanan.nodegraphkit",
+  "version": "1.0.0",
+  "displayName": "KarlBanan Node Graph Kit",
+  "description": "A framework for building node graph editors in Unity. Define your own graph and node assets, and get a full editor window with connections, groups, a minimap and a data panel.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/ClearKitten/com.karlbanan.nodegraphkit#readme",
+  "changelogUrl": "https://github.com/ClearKitten/com.karlbanan.nodegraphkit/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/ClearKitten/com.karlbanan.nodegraphkit/blob/main/LICENSE.md",
+  "keywords": [
+    "node-graph",
+    "graph-editor",
+    "node-editor",
+    "editor-window",
+    "dialogue",
+    "unity",
+    "unity-editor"
+  ],
+  "hideInEditor": false,
+  "dependencies": {},
+  "author": {
+    "name": "Karl Pettersson",
+    "url": "https://github.com/ClearKitten"
+  }
+}
